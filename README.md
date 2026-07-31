@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=m-disha1103&label=Profile%20views&color=0e75b6&style=flat" alt="m-disha1103" /> </p>
 
-- 🔭 I’m currently working on [artify](https://github.com/m-disha1103/artify.git)
+- 🔭 I’m currently working on [Flower-Magic](https://github.com/m-disha1103/Flower-Magic.git)
 
 - 🌱 I’m currently learning **Machine Learning, MLOps, Azure Cloud, System Design, and Software Engineering.**
 
